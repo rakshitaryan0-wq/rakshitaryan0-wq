@@ -1,43 +1,8 @@
 {
  "username": "rakshitaryan0-wq",
- "fetched_at": "2026-11-28T15:34:34.523531+00:00",
+ "fetched_at": "2026-11-29T15:36:30.329815+00:00",
  "sample": false,
  "days": [
-  {
-   "date": "2025-11-23",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-24",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-25",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-26",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-27",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-28",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-29",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-11-30",
    "count": 0,
@@ -1855,19 +1820,24 @@
   },
   {
    "date": "2026-11-28",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-11-29",
    "count": 0,
    "level": 0
   }
  ],
  "stats": {
-  "total": 307,
+  "total": 308,
   "best_day": {
    "date": "2026-10-01",
    "count": 20,
    "level": 4
   },
-  "current_streak": 118,
-  "longest_streak": 118,
+  "current_streak": 119,
+  "longest_streak": 119,
   "monthly": {
    "2025-11": 0,
    "2025-12": 0,
@@ -1881,7 +1851,7 @@
    "2026-08": 48,
    "2026-09": 39,
    "2026-10": 68,
-   "2026-11": 28
+   "2026-11": 29
   }
  }
 }
